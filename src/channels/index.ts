@@ -7,3 +7,13 @@
 // self-registration import below.
 
 import './cli.js';
+// discord
+import './discord.js';
+
+// gmail
+
+// slack
+
+// telegram
+
+// whatsapp
